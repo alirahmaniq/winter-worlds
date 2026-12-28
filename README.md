@@ -11,12 +11,12 @@
 
 <table align="center">
   <tr>
-    <td align="center"><a href="docs/demo.mp4"><img src="docs/demo.gif" alt="Winter Worlds, animated preview" width="300"></a></td>
-    <td align="center"><a href="docs/device.mp4"><img src="docs/device.jpg" alt="Winter Worlds on the real device, watch the video" width="190"></a></td>
+    <td align="center"><a href="https://alirahmaniq.github.io/assets/winter-worlds/demo.mp4"><img src="docs/demo.gif" alt="Winter Worlds, animated preview" width="300"></a></td>
+    <td align="center"><a href="https://alirahmaniq.github.io/assets/winter-worlds/device.mp4"><img src="docs/device.jpg" alt="Winter Worlds on the real device, watch the video" width="190"></a></td>
   </tr>
   <tr>
-    <td align="center"><sub>Animated preview · <a href="docs/demo.mp4">MP4 with music</a></sub></td>
-    <td align="center"><sub>On the real device · <a href="docs/device.mp4">MP4</a></sub></td>
+    <td align="center"><sub>Animated preview · <a href="https://alirahmaniq.github.io/assets/winter-worlds/demo.mp4">MP4 with music</a></sub></td>
+    <td align="center"><sub>On the real device · <a href="https://alirahmaniq.github.io/assets/winter-worlds/device.mp4">MP4</a></sub></td>
   </tr>
 </table>
 
