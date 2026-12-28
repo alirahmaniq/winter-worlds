@@ -1,0 +1,8 @@
+# Written by tools/make_pack.cjs. Artwork stays on your computer: it may include characters you cannot share.
+/pack/Globe.bin
+/pack/bg*.bin
+/WinterWorlds/assets.S
+# Music rendering
+/pack/classic?.raw
+/pack/*.wav
+/build*/
