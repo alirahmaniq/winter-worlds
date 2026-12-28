@@ -9,14 +9,24 @@
 ![Display](https://img.shields.io/badge/display-1.75%E2%80%B3%20AMOLED%20466%C3%97466-black)
 ![Copyright](https://img.shields.io/badge/%C2%A9-all%20rights%20reserved-lightgrey)
 
-<p align="center"><a href="docs/demo.mp4"><img src="docs/demo.gif" alt="Winter Worlds, animated preview" width="320"></a></p>
-<p align="center"><sub>Animated preview made with the firmware's own drawing code, not a screen recording · <a href="docs/demo.mp4">video with music (MP4)</a></sub></p>
+<table align="center">
+  <tr>
+    <td align="center"><a href="docs/demo.mp4"><img src="docs/demo.gif" alt="Winter Worlds, animated preview" width="300"></a></td>
+    <td align="center"><a href="docs/device.mp4"><img src="docs/device.jpg" alt="Winter Worlds on the real device, watch the video" width="190"></a></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>Animated preview · <a href="docs/demo.mp4">MP4 with music</a></sub></td>
+    <td align="center"><sub>On the real device · <a href="docs/device.mp4">MP4</a></sub></td>
+  </tr>
+</table>
+
+<p align="center"><sub>The preview is made with the firmware's own drawing code. It is not a screen recording.</sub></p>
 
 Winter Worlds is firmware for a palm-sized round AMOLED board. Each of its four winter scenes has an
 animated character, falling snow, its own piece of classical music and its own New Year greeting. It
 works offline: no app, no account, no internet.
 
-> **The character artwork is not in this repository.** The preview shows my own device, with characters
+> **The character artwork is not in this repository.** The videos show my own version, with characters
 > from Disney's *Frozen* rendered from 3D models I am not entitled to pass on. A script draws simple
 > snowmen instead, so you can build and run everything. See [Credits](#credits-and-references).
 
@@ -131,7 +141,7 @@ licenses/           font licences
 This is a non-commercial fan project. *Frozen* and its characters are © Disney. *Kingdom Hearts III* is by
 Square Enix and Disney. The project is not affiliated with, sponsored by or endorsed by either company.
 
-The preview shows characters rendered from these 3D models. None of the models, textures or rendered frame
+The videos show characters rendered from these 3D models. None of the models, textures or rendered frame
 data is included here, and the licence named on a page may not cover the game's or Disney's own rights.
 
 | Character | Model | Licence stated by the source |
@@ -141,7 +151,7 @@ data is included here, and the licence named on a page may not cover the game's 
 | Olaf | [Frozen Olaf Rigged Model](https://www.deviantart.com/939163156/art/3D-Model-Frozen-Olaf-Rigged-Model-Download-856941377) by GD Studio (2020) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
 | Kristoff | [Kristoff](https://sketchfab.com/3d-models/kristoff-124daff90e8e4440b0426ecc1a4e07ad), uploaded by [The Evening Star (dokidisneydangan)](https://sketchfab.com/dokidisneydangan). From *Kingdom Hearts*. | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 
-I posed, animated and rendered the models for a small round screen. The Olaf animation in the preview is an
+I posed, animated and rendered the models for a small round screen. The Olaf animation in the videos is an
 adaptation of GD Studio's model and is shared under CC BY-SA 4.0.
 
 - **Music:** the compositions are in the public domain. The shortened arrangements and recordings were made for this project.

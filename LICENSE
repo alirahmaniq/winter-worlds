@@ -13,6 +13,6 @@ Contact: https://alirahmaniq.github.io
 Third-party material keeps its own terms:
 - WinterWorlds/es8311.c, es8311.h, es8311_reg.h: (c) Espressif Systems, Apache License 2.0
 - Lettering in pack/message*.raw: Sacramento and Lora fonts, SIL Open Font License 1.1 (see licenses/)
-- docs/demo.mp4 and docs/demo.gif show characters (c) Disney. No rights to them are granted here.
+- The videos and images in docs/ show characters (c) Disney. No rights to them are granted here.
   The Olaf animation is adapted from a model by GD Studio (2020) and is shared under CC BY-SA 4.0,
   https://creativecommons.org/licenses/by-sa/4.0/
