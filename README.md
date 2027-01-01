@@ -161,6 +161,16 @@ adaptation of GD Studio's model and is shared under CC BY-SA 4.0.
 
 If you own rights in something shown here and would like it changed or removed, please open an issue.
 
+## If you use this project
+
+Please refer to it. If you use Winter Worlds, show it, or build on its code or ideas, name the project and its author
+and link back to it, for example:
+
+> Winter Worlds by alirahmaniq, https://github.com/alirahmaniq/winter-worlds
+
+The terms under [Copyright](#copyright) apply as well. Winter Worlds is also one of the six apps in
+[Pocket Orbit](https://github.com/alirahmaniq/pocket-orbit).
+
 ## Copyright
 
 © 2026 alirahmaniq. All rights reserved for the code, music arrangements, stand-in artwork and design, except
